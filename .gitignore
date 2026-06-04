@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# venv
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Data (do not commit large rasters)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# GEE / credentials
+.config/earthengine/
+*.json.credentials
+.env
+
+# Editor
+.vscode/
+.idea/
